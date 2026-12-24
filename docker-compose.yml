@@ -1,0 +1,12 @@
+services:
+  ethamail:
+    build: .
+    image: ethamail:latest
+    container_name: ethamail
+    restart: unless-stopped
+    environment:
+      - PORT=4000
+    ports:
+      # Where to publish it, e.g. ETHAMAIL_PORT=127.0.0.1:4000 in .env to
+      # keep it behind a reverse proxy on this machine.
+      - "${ETHAMAIL_PORT:-4000}:4000"

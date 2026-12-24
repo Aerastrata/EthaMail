@@ -1,0 +1,15 @@
+[package]
+name = "ethamail-desktop"
+version = "0.1.0"
+description = "EthaMail desktop app (wraps the EthaMail website)"
+edition = "2021"
+
+[lib]
+name = "ethamail_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }

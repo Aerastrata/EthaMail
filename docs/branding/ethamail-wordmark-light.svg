@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="96" viewBox="0 0 330 96" role="img" aria-label="EthaMail">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22C3A6"/>
+      <stop offset="1" stop-color="#0A8676"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(8 12) scale(2.25)">
+    <rect width="32" height="32" rx="9" fill="url(#g)"/>
+    <path d="M7 11.5 16 18l9-6.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M7 11.5V21a1.5 1.5 0 0 0 1.5 1.5h15A1.5 1.5 0 0 0 25 21v-9.5" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="104" y="66" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="600" letter-spacing="-1" fill="#E8F0F0">Etha<tspan fill="#22C3A6">Mail</tspan></text>
+</svg>

@@ -1,0 +1,12 @@
+node_modules
+server/node_modules
+web/node_modules
+server/dist
+web/dist
+.git
+.claude
+*.log
+app/build
+app/.dart_tool
+app/android
+app/ios
